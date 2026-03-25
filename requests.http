@@ -1,0 +1,27 @@
+### END point para consultar todos los libros
+GET http://127.0.0.1:3000/books HTTP/1.1
+
+### END point para consultar por el id del libro
+GET http://127.0.0.1:3000/books/2 HTTP/1.1
+
+### Crear el end point para insertar datos al json
+POST http://localhost:3000/books HTTP/1.1
+Content-Type: application/json
+
+{
+    "name" : "Hablan los gurús",
+    "author" : "Joseph Boyett",
+    "year" : 2024
+}
+
+### Ruta PUT para actuliazar un libro existente por su ID 
+
+PUT http://localhost:3000/books/11 HTTP/1.1
+Content-Type:  application/json
+
+{
+    "year": 2019
+}
+
+### Eliminar un libro por su ID
+DELETE http://localhost:3000/books/11 HTTP/1.1
